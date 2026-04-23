@@ -1,0 +1,12 @@
+
+{
+  "valido": {
+    "nome": "Danillo",
+    "email": "danillo@gmail.com",
+    "senha": "123456"
+  },
+  "invalido": {
+    "email": "daniloemail.com",
+    "senha": "123"
+  }
+}
