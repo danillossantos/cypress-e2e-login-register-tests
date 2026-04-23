@@ -1,15 +1,19 @@
 # Cypress E2E Login and Register Tests
 
-Projeto de automação de testes utilizando Cypress.
+Projeto de automação de testes utilizando Cypress para validação de fluxo de usuário.
 
 ## 🧪 Cenários testados
+- Login válido
 - Cadastro de usuário
-- Login
 - Validação de campos
 
 ## ⚠️ Observação
-Projeto baseado em ambiente simples, sem integração com API ou banco de dados.
+Este projeto utiliza um ambiente simplificado, sem integração com API ou banco de dados.
 
-## 🚀 Como rodar
+## 🛠️ Tecnologias
+- Cypress
+- JavaScript
+
+## 🚀 Como executar
 npm install
 npx cypress open
